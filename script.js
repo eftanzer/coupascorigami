@@ -273,6 +273,12 @@ const ACHIEVEMENTS_DATA = {
             "image": "images/ezra_tanzer.jpeg"
         },
         {
+            "score": 75,
+            "date": "2025-03-27",
+            "username": "Peter Isaid",
+            "image": "images/peter_isaid.jpeg"
+        },
+        {
             "score": 77,
             "date": "2025-11-18",
             "username": "Ezra Tanzer",
