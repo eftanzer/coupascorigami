@@ -276,7 +276,7 @@ const ACHIEVEMENTS_DATA = {
             "score": 75,
             "date": "2025-03-27",
             "username": "Peter Isaid",
-            "image": "images/peter_isaid.jpeg"
+            "image": "images/peter_isaid.png"
         },
         {
             "score": 77,
